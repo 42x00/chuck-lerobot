@@ -63,3 +63,6 @@ temp/
 .DS_Store
 .AppleDouble
 .LSOverride
+
+# LeRobot source (users should install via pip)
+lerobot/
